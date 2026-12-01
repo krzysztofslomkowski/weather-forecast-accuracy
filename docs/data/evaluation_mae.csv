@@ -1,4 +1,4 @@
 rank,provider,observations_count,mae_c
-1,open-meteo,101,0.9584158415841587
+1,open-meteo,102,0.9529411764705884
 2,weatherapi,40,1.0325
-3,openweathermap,102,1.48156862745098
+3,openweathermap,103,1.480388349514563
