@@ -1,6 +1,6 @@
 # Weather Forecast Accuracy — Torrevieja, Spain
 
-Generated automatically: **2026-12-30 06:41 UTC**.
+Generated automatically: **2026-12-30 20:17 UTC**.
 
 ## Business question
 
@@ -14,29 +14,29 @@ Lower MAE means a more accurate provider for this location and horizon.
 
 ## Current result
 
-Best provider so far: **open-meteo** with MAE **1.01°C**.
+Best provider so far: **open-meteo** with MAE **0.92°C**.
 
 | Metric | Value |
 | --- | --- |
 | Providers compared | 3 |
-| Completed comparisons | 297 |
-| Target-date range | 2026-08-09 → 2026-12-27 |
+| Completed comparisons | 302 |
+| Target-date range | 2026-08-09 → 2026-12-29 |
 
 ## Provider ranking
 
 | rank | provider | observations_count | mae_c | bias_c |
 | --- | --- | --- | --- | --- |
-| 1 | open-meteo | 126 | 1.01 | -0.37 |
-| 2 | weatherapi | 43 | 1.10 | -0.63 |
-| 3 | openweathermap | 128 | 1.43 | -1.12 |
+| 1 | open-meteo | 128 | 0.92 | -0.40 |
+| 2 | weatherapi | 44 | 0.99 | -0.76 |
+| 3 | openweathermap | 130 | 1.37 | -1.14 |
 
 ## Daily wins
 
 | provider | daily_wins |
 | --- | --- |
-| open-meteo | 76 |
+| open-meteo | 77 |
 | openweathermap | 39 |
-| weatherapi | 13 |
+| weatherapi | 14 |
 
 ## Public data files
 
